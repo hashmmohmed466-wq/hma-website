@@ -4,540 +4,253 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>شركة HMA للتجارة المحدودة | HMA Trading Co. Ltd</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #0f2b48;
-      --accent: #d4af37;
-      --dark: #1e293b;
-      --light: #f8fafc;
-      --white: #ffffff;
-      --border: #e2e8f0;
-      --text-muted: #64748b;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Cairo', sans-serif;
-    }
-
-    body {
-      background-color: var(--light);
-      color: var(--dark);
-      line-height: 1.6;
-    }
-
-    header {
-      background: var(--primary);
-      padding: 15px 25px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-    }
-
-    .brand-logo {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-    }
-
-    .logo-badge {
-      background: linear-gradient(135deg, #d4af37, #f3e5ab, #aa771c);
-      color: var(--primary);
-      font-weight: 900;
-      font-size: 22px;
-      padding: 4px 14px;
-      border-radius: 8px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-    }
-
-    .brand-text {
-      color: var(--white);
-      font-size: 18px;
-      font-weight: 800;
-    }
-
-    .brand-text span {
-      display: block;
-      font-size: 11px;
-      color: var(--accent);
-      letter-spacing: 1px;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-    }
-
-    nav a {
-      color: #cbd5e1;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 15px;
-      transition: color 0.3s;
-    }
-
-    nav a:hover {
-      color: var(--accent);
-    }
-
-    .nav-btn {
-      background: var(--accent);
-      color: var(--primary) !important;
-      padding: 8px 18px;
-      border-radius: 6px;
-      font-weight: 700 !important;
-    }
-
-    .hero {
-      background: linear-gradient(rgba(15, 43, 72, 0.92), rgba(15, 43, 72, 0.92)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80') center/cover;
-      color: var(--white);
-      text-align: center;
-      padding: 85px 20px 75px;
-    }
-
-    .hero-logo-box {
-      margin-bottom: 20px;
-    }
-
-    .hero-logo-badge {
-      display: inline-block;
-      border: 2px solid var(--accent);
-      padding: 10px 30px;
-      border-radius: 12px;
-      background: rgba(255, 255, 255, 0.05);
-    }
-
-    .hero-logo-badge h2 {
-      font-size: 36px;
-      font-weight: 900;
-      color: var(--accent);
-      line-height: 1.1;
-    }
-
-    .hero-logo-badge p {
-      font-size: 12px;
-      color: #f1f5f9;
-      letter-spacing: 1px;
-      margin: 0;
-    }
-
-    .hero h1 {
-      font-size: 32px;
-      font-weight: 800;
-      margin-bottom: 15px;
-    }
-
-    .hero p.lead {
-      font-size: 17px;
-      color: #cbd5e1;
-      max-width: 650px;
-      margin: 0 auto 30px;
-    }
-
-    .hero-btns {
-      display: flex;
-      justify-content: center;
-      gap: 15px;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 12px 28px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 15px;
-      text-decoration: none;
-      transition: all 0.3s;
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: var(--primary);
-    }
-
-    .btn-outline {
-      border: 2px solid var(--accent);
-      color: var(--accent);
-    }
-
-    .btn-outline:hover {
-      background: var(--accent);
-      color: var(--primary);
-    }
-
-    .section {
-      padding: 60px 20px;
-      max-width: 1100px;
-      margin: auto;
-    }
-
-    .section-title {
-      text-align: center;
-      margin-bottom: 40px;
-    }
-
-    .section-title h2 {
-      font-size: 28px;
-      color: var(--primary);
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
-
-    .section-title div {
-      width: 60px;
-      height: 4px;
-      background: var(--accent);
-      margin: auto;
-      border-radius: 2px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: var(--white);
-      border-radius: 12px;
-      padding: 30px 24px;
-      border: 1px solid var(--border);
-      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
-      text-align: center;
-      transition: transform 0.3s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-    }
-
-    .card-icon {
-      font-size: 38px;
-      margin-bottom: 15px;
-    }
-
-    .card h3 {
-      color: var(--primary);
-      font-size: 20px;
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 14px;
-      margin-bottom: 20px;
-    }
-
-    .card-featured {
-      border: 2px solid var(--accent);
-      position: relative;
-    }
-
-    .featured-tag {
-      position: absolute;
-      top: -12px;
-      right: 20px;
-      background: var(--accent);
-      color: var(--primary);
-      font-size: 11px;
-      font-weight: 800;
-      padding: 3px 12px;
-      border-radius: 20px;
-    }
-
-    .payment-section {
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 40px 25px;
-      border: 1px solid var(--border);
-      box-shadow: 0 4px 15px rgba(0,0,0,0.03);
-    }
-
-    .payment-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-      margin-top: 25px;
-    }
-
-    .payment-box {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 10px;
-      padding: 22px 18px;
-      text-align: center;
-    }
-
-    .payment-box h4 {
-      color: var(--primary);
-      font-size: 17px;
-      margin: 10px 0 6px;
-    }
-
-    .payment-box p {
-      color: var(--text-muted);
-      font-size: 13px;
-    }
-
-    .contact-card {
-      background: var(--primary);
-      color: var(--white);
-      border-radius: 16px;
-      padding: 45px 25px;
-      text-align: center;
-    }
-
-    .contact-card h2 {
-      font-size: 28px;
-      margin-bottom: 12px;
-    }
-
-    .contact-card p {
-      color: #cbd5e1;
-      font-size: 15px;
-      max-width: 600px;
-      margin: 0 auto 20px;
-    }
-
-    .contact-info-list {
-      margin: 20px auto 25px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      align-items: center;
-    }
-
-    .phone-display {
-      font-size: 24px;
-      font-weight: 800;
-      direction: ltr;
-      display: inline-block;
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    .email-display {
-      font-size: 17px;
-      font-weight: 700;
-      direction: ltr;
-      display: inline-block;
-      color: #f1f5f9;
-      text-decoration: none;
-      background: rgba(255, 255, 255, 0.08);
-      padding: 8px 20px;
-      border-radius: 25px;
-      border: 1px solid rgba(212, 175, 55, 0.4);
-      transition: all 0.3s;
-    }
-
-    .email-display:hover {
-      color: var(--accent);
-      border-color: var(--accent);
-      background: rgba(255, 255, 255, 0.15);
-    }
-
-    .whatsapp-float {
-      position: fixed;
-      bottom: 25px;
-      left: 25px;
-      background: #25d366;
-      color: white;
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 30px;
-      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
-      text-decoration: none;
-      z-index: 9999;
-    }
-
-    footer {
-      background: #081726;
-      color: #94a3b8;
-      text-align: center;
-      padding: 25px 20px;
-      font-size: 13px;
-    }
-
-    footer a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    @media (max-width: 768px) {
-      header {
-        flex-direction: column;
-        gap: 12px;
-      }
-      nav {
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- شريط التنقل العلوي مع شعار HMA -->
-  <header>
-    <a href="#" class="brand-logo">
-      <div class="logo-badge">HMA</div>
-      <div class="brand-text">
-        شركة HMA للتجارة المحدودة
-        <span>HMA TRADING CO. LTD</span>
-      </div>
-    </a>
-    <nav>
-      <a href="#about">من نحن</a>
-      <a href="#services">الأنشطة</a>
-      <a href="#payments">طرق الدفع</a>
-      <a href="#contact" class="nav-btn">تواصل معنا</a>
-    </nav>
-  </header>
-
-  <!-- واجهة البداية -->
-  <section class="hero">
-    <div class="hero-logo-box">
-      <div class="hero-logo-badge">
-        <h2>HMA</h2>
-        <p>TRADING CO. LTD</p>
-      </div>
-    </div>
-    <h1>الريادة في التجارة العامة والحلول المتكاملة</h1>
-    <p class="lead">شركة HMA للتجارة المحدودة — بوابتكم الموثوقة للتجارة العامة، التوريدات الشاملة، وخدمات متجر هاشم فون للأجهزة الذكية والإلكترونيات.</p>
-    <div class="hero-btns">
-      <a href="https://wa.me/249998040864?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%B4%D8%B1%D9%83%D8%A9%20HMA" target="_blank" class="btn btn-primary">تواصل عبر واتساب مباشرة</a>
-      <a href="https://hma-stor.netlify.app/" target="_blank" class="btn btn-outline">زيارة متجر هاشم فون 📱</a>
-    </div>
-  </section>
-
-  <!-- من نحن -->
-  <section class="section" id="about">
-    <div class="section-title">
-      <h2>من نحن</h2>
-      <div></div>
-    </div>
-    <p style="text-align: center; max-width: 800px; margin: auto; font-size: 16px; color: var(--text-muted);">
-      شركة <strong>HMA للتجارة المحدودة</strong> مؤسسة تجارية تسعى لتقديم أعلى مستويات الكفاءة والموثوقية في مجالات التجارة العامة والتوريدات، وتوفير الحلول والمنتجات الاستهلاكية والتقنية لعملائنا وشركائنا بأمان وسرعة.
-    </p>
-  </section>
-
-  <!-- أنشطتنا وخدماتنا -->
-  <section class="section" id="services" style="padding-top: 0;">
-    <div class="section-title">
-      <h2>أنشطتنا وخدماتنا</h2>
-      <div></div>
-    </div>
-    <div class="grid">
-      <div class="card">
-        <div class="card-icon">🏢</div>
-        <h3>التجارة العامة والتوريدات</h3>
-        <p>توفير وتوزيع البضائع والمنتجات بمواصفات قياسية وسرعة تلبية لاحتياجات الشركات والأفراد في السوق.</p>
-        <a href="https://wa.me/249998040864?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%8A%D8%AF" target="_blank" style="color: var(--primary); font-weight: 700; text-decoration: none;">طلب توريد &larr;</a>
-      </div>
-
-      <div class="card card-featured">
-        <div class="featured-tag">متجرنا الرسمي</div>
-        <div class="card-icon">📱</div>
-        <h3>متجر هاشم فون</h3>
-        <p>المنصة المعتمدة لشراء أحدث الهواتف الذكية، ساعات اليد، وكافة إكسسوارات الأجهزة الأصلية بأسعار منافسة.</p>
-        <a href="https://hma-stor.netlify.app/" target="_blank" class="btn btn-primary" style="padding: 8px 18px; font-size: 13px;">دخول المتجر الإلكتروني</a>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🤝</div>
-        <h3>الشراكات والوكالات</h3>
-        <p>بناء تعاون استراتيجي وشبكة توزيع موسعة مع الموردين والمؤسسات لخدمة عملائنا بأفضل المعايير.</p>
-        <a href="https://wa.me/249998040864?text=%D8%B7%D9%84%D8%A8%20%D8%B4%D8%B1%D8%A7%D9%83%D8%A9%20%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%85%D8%B9%20HMA" target="_blank" style="color: var(--primary); font-weight: 700; text-decoration: none;">طلب شراكة &larr;</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- طرق الدفع والمعاملات المالية -->
-  <section class="section" id="payments">
-    <div class="payment-section">
-      <div class="section-title" style="margin-bottom: 15px;">
-        <h2>طرق الدفع والتعاملات المالية</h2>
-        <div></div>
-      </div>
-      <p style="text-align: center; color: var(--text-muted); font-size: 15px;">
-        نحرص على تسهيل سداد المعاملات وتوفير قنوات مرنة وموثوقة لعملائنا الكرام:
-      </p>
-
-      <div class="payment-grid">
-        <div class="payment-box">
-          <div style="font-size: 32px;">💵</div>
-          <h4>الدفع نقداً (كاش)</h4>
-          <p>متاح ومقبول مباشرة عند الاستلام وإتمام الصفقات الميدانية.</p>
-        </div>
-
-        <div class="payment-box">
-          <div style="font-size: 32px;">🏦</div>
-          <h4>بنك الخرطوم</h4>
-          <p>التحويل السريع والمباشر عبر تطبيق <strong>بنكك (Bankak)</strong>.</p>
-        </div>
-
-        <div class="payment-box">
-          <div style="font-size: 32px;">🏛️</div>
-          <h4>بنك المشرق</h4>
-          <p>معاملات مصرفية آمنة وتحويلات معتمدة لخدمتكم بيسر وسلاسة.</p>
-        </div>
-
-        <div class="payment-box">
-          <div style="font-size: 32px;">💳</div>
-          <h4>بنك أم درمان الوطني</h4>
-          <p>دعم التحويلات السريعة عبر خدمة وتطبيق <strong>أوكاش (O-Kash)</strong>.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- قسم تواصل معنا المباشر مع رقم الهاتف والبريد الرسمي باسم النطاق -->
-  <section class="section" id="contact">
-    <div class="contact-card">
-      <h2>يسعدنا تواصلكم الدائم معنا</h2>
-      <p>للطلبات المباشرة، التوريدات، أو استفسارات متجر هاشم فون، يسعدنا تواصلكم عبر الهاتف، الواتساب، أو البريد الإلكتروني الرسمي:</p>
-      
-      <div class="contact-info-list">
+  <!-- 1. الشريط العلوي للشعار ومعلومات التواصل -->
+  <div class="top-bar">
+    <div class="container top-flex">
+      <div class="logo-box">
+        <span class="logo-badge">HMA</span>
         <div>
-          <a href="tel:+249998040864" class="phone-display">📞 +249 99 804 0864</a>
-        </div>
-        <div>
-          <a href="mailto:info@hmatrading-co.com" class="email-display">✉️ info@hmatrading-co.com</a>
+          <strong>شركة HMA للتجارة المحدودة</strong>
+          <small>HMA TRADING CO. LTD</small>
         </div>
       </div>
+      <div class="top-contacts">
+        <span>📞 218931458549+</span>
+        <span>✉️ Info@hmatrading-co.com</span>
+        <span>🌐 hmatrading-co.com</span>
+      </div>
+    </div>
+  </div>
 
-      <a href="https://wa.me/249998040864?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%B4%D8%B1%D9%83%D8%A9%20HMA" target="_blank" class="btn btn-primary">
-        محادثة مباشرة عبر واتساب 💬
+  <!-- 2. شريط التنقل الرئيسي -->
+  <nav class="navbar">
+    <div class="container nav-flex">
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">الرئيسية</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#services">الأنشطة والخدمات</a></li>
+        <li><a href="#payments">طرق الدفع</a></li>
+        <li><a href="#stats">أرقامنا</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+      <a href="https://hashmmohmed466-wq.github.io/hma-quote/" target="_blank" class="btn-gold-nav">
+        مُقدّر المشاريع وعروض الأسعار ⚡
       </a>
     </div>
+  </nav>
+
+  <!-- 3. البانر الافتتاحي (Hero Section) -->
+  <header id="hero" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="hero-tag">HMA TRADING CO. LTD — بوابتكم الموثوقة</span>
+        <h1>الريادة في التجارة العامة<br><span>والحلول الرقمية المتكاملة</span></h1>
+        <p>نجمع بين قوة التجارة العامة والتوريدات الشاملة، وخدمات متجر هاشم فون للأجهزة الذكية، وأحدث حلول تطوير البرمجيات والاستضافة السحابية في مكان واحد.</p>
+        <div class="hero-btns">
+          <a href="https://wa.me/218931458549" target="_blank" class="btn-primary">تواصل عبر واتساب مباشرة</a>
+          <a href="https://hashmmohmed466-wq.github.io/hma-quote/" target="_blank" class="btn-outline">اطلب عرض سعر برمجي</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="tech-card-mock">
+          <div class="mock-header">● منظومة أعمال HMA المتكاملة</div>
+          <h3>توريدات • إلكترونيات • برمجيات</h3>
+          <p>تغطية شاملة لاحتياجات الأفراد والمؤسسات بأعلى معايير الجودة والالتزام.</p>
+          <div class="mock-badges">
+            <span>التجارة العامة</span>
+            <span>متجر هاشم فون</span>
+            <span>HMA Cloud & Dev</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 4. قسم التعريف بالشركة (خلفية بيضاء نظيفة) -->
+  <section id="about" class="section-white">
+    <div class="container">
+      <div class="sec-head">
+        <h2>تعرف على <span>شركة HMA للتجارة المحدودة</span></h2>
+        <div class="line-gold"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-art">
+          <div class="art-frame">
+            <div class="art-inner">
+              <span class="art-icon">🏢</span>
+              <h3>HMA TRADING CO. LTD</h3>
+              <p>تكامل تجاري وتقني يخدم السوق المحلي والإقليمي بموثوقية عالية.</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3>رؤيتنا ونشاطنا المؤسسي</h3>
+          <p>تعمل <strong>شركة HMA للتجارة المحدودة</strong> وفق رؤية حديثة تدمج بين الأنشطة التجارية الأساسية والتحول الرقمي المتطور، لتكون الشريك الأول للشركات والمؤسسات والأفراد.</p>
+          <p>من خلال قطاعاتنا المتخصصة — بدءاً من التجارة العامة والتوريدات، مروراً بـ <strong>متجر هاشم فون</strong> للأجهزة الذكية والإلكترونيات، وصولاً إلى <strong>قطاع البرمجيات والاستضافة السحابية</strong> — نضمن لعملائنا حلولاً عملية متكاملة.</p>
+          <ul class="check-list">
+            <li>✔ موثوقية عالية في عقود التجارة العامة والتوريدات الشاملة</li>
+            <li>✔ أحدث الأجهزة الذكية والإلكترونيات عبر متجر هاشم فون</li>
+            <li>✔ تطوير الأنظمة المؤسسية، المواقع، والاستضافات السحابية</li>
+          </ul>
+          <a href="#services" class="btn-dark">استعرض كافة الأنشطة ←</a>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <!-- زر الواتساب العائم -->
-  <a href="https://wa.me/249998040864?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%20HMA" target="_blank" class="whatsapp-float">
-    💬
-  </a>
+  <!-- 5. قسم الأنشطة والخدمات بالأيقونات الدائرية البارزة -->
+  <section id="services" class="services-wrapper">
+    <div class="services-banner">
+      <div class="container">
+        <h2>أنشطتنا وخدماتنا</h2>
+        <p>باقة متكاملة تجمع بين التجارة والتوريدات، الإلكترونيات، والحلول البرمجية المتقدمة</p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="services-cards">
+        <div class="srv-card">
+          <div class="srv-icon">📦</div>
+          <h3>التجارة العامة والتوريدات</h3>
+          <p>تأمين وتوريد مختلف السلع والبضائع والتجهيزات للمؤسسات والشركات بكفاءة عالية.</p>
+        </div>
+        <div class="srv-card">
+          <div class="srv-icon">📱</div>
+          <h3>متجر هاشم فون</h3>
+          <p>توفير أحدث الهواتف الذكية، الأجهزة الإلكترونية، وملحقاتها الأصلية بضمان موثوق.</p>
+        </div>
+        <div class="srv-card">
+          <div class="srv-icon">💻</div>
+          <h3>تطوير المواقع والأنظمة</h3>
+          <p>برمجة مواقع الشركات والأنظمة الإدارية والطبية الذكية التي تعمل حتى بدون إنترنت.</p>
+        </div>
+        <div class="srv-card">
+          <div class="srv-icon">☁️</div>
+          <h3>الاستضافة وحجز النطاقات</h3>
+          <p>استضافة سحابية فائقة السرعة وحجز النطاقات الرسمية (.com) مع بريد إلكتروني مؤسسي.</p>
+        </div>
+        <div class="srv-card">
+          <div class="srv-icon">📡</div>
+          <h3>المنصات الرقمية والإعلام</h3>
+          <p>إدارة وتطوير المنصات التعليمية والإعلامية التفاعلية وحلول التحول الرقمي.</p>
+        </div>
+      </div>
+      <div class="center-btn">
+        <a href="https://hashmmohmed466-wq.github.io/hma-quote/" target="_blank" class="btn-dark">احسب تكلفة مشروعك البرمجي الآن</a>
+      </div>
+    </div>
+  </section>
 
-  <!-- التذييل الرسمي -->
-  <footer>
-    <p>جميع الحقوق محفوظة &copy; 2026 شركة <strong>HMA للتجارة المحدودة</strong> (HMA Trading Co. Ltd)</p>
-    <p style="margin-top: 6px; font-size: 12px; color: #94a3b8;">
-      الخرطوم — السودان | هاتف: <a href="tel:+249998040864">+249998040864</a> | بريد: <a href="mailto:info@hmatrading-co.com">info@hmatrading-co.com</a>
-    </p>
+  <!-- 6. قسم طرق الدفع المعتمدة -->
+  <section id="payments" class="section-white" style="border-bottom: 1px solid #E2E8F0;">
+    <div class="container">
+      <div class="sec-head">
+        <h2>طرق <span>الدفع المعتمدة</span></h2>
+        <div class="line-gold"></div>
+        <p style="color: var(--mut); margin-top: 10px;">نوفر خيارات دفع مرنة وآمنة لتسهيل معاملات عملائنا محلياً ودولياً</p>
+      </div>
+      <div class="pay-grid">
+        <div class="pay-card">
+          <span class="pay-ico">🏦</span>
+          <h4>التحويلات المصرفية</h4>
+          <p>قبول التحويلات البنكية المباشرة للشركات والأفراد مع إصدار فواتير رسمية.</p>
+        </div>
+        <div class="pay-card">
+          <span class="pay-ico">📲</span>
+          <h4>المحافظ والدفع الإلكتروني</h4>
+          <p>تسهيل السداد عبر التطبيقات المصرفية والمحافظ الإلكترونية المعتمدة.</p>
+        </div>
+        <div class="pay-card">
+          <span class="pay-ico">💵</span>
+          <h4>الدفع النقدي المباشر</h4>
+          <p>السداد المباشر عند الاستلام أو عبر مكاتبنا ونقاط البيع المعتمدة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. قسم الشركة في أرقام -->
+  <section id="stats" class="section-white">
+    <div class="container stats-layout">
+      <div class="stats-img-box">
+        <div class="stats-badge-card">
+          <span class="big-icon">🚀</span>
+          <h4>نمو مستمر وشراكات ناجحة</h4>
+          <p>نجمع بين الخبرة التجارية والابتكار البرمجي</p>
+        </div>
+      </div>
+      <div class="stats-info">
+        <h3>📊 شركة HMA في أرقام</h3>
+        <p>نفخر بثقة عملائنا في قطاعات التجارة والإلكترونيات والحلول الرقمية، ونسعى دائماً لتقديم قيمة حقيقية ومستدامة.</p>
+        <div class="num-boxes">
+          <div class="nbox"><strong>+3</strong><span>قطاعات رئيسية</span></div>
+          <div class="nbox"><strong>+150</strong><span>عميل ومؤسسة</span></div>
+          <div class="nbox"><strong>99.9%</strong><span>استقرار الأنظمة</span></div>
+          <div class="nbox"><strong>24/7</strong><span>تواصل ودعم</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. تقييمات العملاء -->
+  <section id="reviews" class="reviews-section">
+    <div class="container reviews-grid">
+      <div class="rev-intro">
+        <h3>💬 ثقة عملائنا</h3>
+        <p>شهادات نعتز بها من شركائنا في القطاع التجاري والطبي والمنصات الرقمية.</p>
+      </div>
+      <div class="rev-cards">
+        <div class="rev-card">
+          <p>"احترافية عالية في التعامل، وسرعة في الإنجاز سواء في التوريدات أو في تطوير الأنظمة الرقمية المتكاملة."</p>
+          <div class="stars">★★★★★</div>
+          <strong>شركاء القطاع التجاري والطبي</strong>
+        </div>
+        <div class="rev-card">
+          <p>"تجربة ممتازة مع متجر هاشم فون وخدمات الاستضافة السحابية لشركة HMA. مصداقية والتزام تام بالمواعيد."</p>
+          <div class="stars">★★★★★</div>
+          <strong>عملاء متجر هاشم فون ومنصة هاشم tv</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. التذييل (Footer) -->
+  <footer id="contact" class="main-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo-box" style="margin-bottom: 10px;">
+          <span class="logo-badge">HMA</span>
+          <strong style="color:#fff">شركة HMA للتجارة المحدودة</strong>
+        </div>
+        <p>بوابتكم الموثوقة للتجارة العامة، التوريدات الشاملة، خدمات متجر هاشم فون، وتطوير البرمجيات والاستضافة.</p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#services">الأنشطة والخدمات</a></li>
+          <li><a href="#payments">طرق الدفع</a></li>
+          <li><a href="https://hashmmohmed466-wq.github.io/hma-quote/" target="_blank">مُقدّر الأسعار الفوري</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>قنوات التواصل الرسمية</h4>
+        <p>📧 Info@hmatrading-co.com</p>
+        <p>📱 واتساب: 218931458549+</p>
+        <p>📱 واتساب: 249998040864+</p>
+        <p>🌐 hmatrading-co.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      جميع الحقوق محفوظة © 2026 شركة HMA للتجارة المحدودة (HMA TRADING CO. LTD)
+    </div>
   </footer>
+
+  <!-- زر واتساب عائم -->
+  <a href="https://wa.me/218931458549" target="_blank" class="float-wa" title="تواصل عبر واتساب">💬</a>
 
 </body>
 </html>
