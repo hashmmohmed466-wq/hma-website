@@ -170,3 +170,86 @@ body { font-family: system-ui, -apple-system, sans-serif; color: var(--txt); bac
 
 .float-wa { position: fixed; bottom: 20px; left: 20px; background: #22C55E; color: #fff; width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.55rem; text-decoration: none; box-shadow: 0 6px 18px rgba(34, 197, 94, 0.4); z-index: 999; transition: 0.25s; }
 .float-wa:hover { transform: scale(1.08); }
+/* =========================================
+   قائمة واتساب الذكية متعددة الفروع
+   ========================================= */
+.wa-widget {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.wa-menu {
+  background: var(--white);
+  border: 1.5px solid var(--gold);
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 10px 25px rgba(11, 19, 43, 0.25);
+  width: 230px;
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+  animation: fadeInUp 0.25s ease;
+}
+
+.wa-menu.open {
+  display: flex;
+}
+
+.wa-menu-title {
+  font-size: 0.82rem;
+  font-weight: bold;
+  color: var(--dark);
+  border-bottom: 1px solid #E2E8F0;
+  padding-bottom: 6px;
+  text-align: right;
+}
+
+.wa-branch-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--soft-bg);
+  color: var(--dark);
+  text-decoration: none;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.wa-branch-btn:hover {
+  background: #22C55E;
+  color: #fff;
+}
+
+.float-wa-btn {
+  background: #22C55E;
+  color: #fff;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  box-shadow: 0 6px 18px rgba(34, 197, 94, 0.4);
+  transition: 0.25s;
+}
+
+.float-wa-btn:hover {
+  transform: scale(1.08);
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
